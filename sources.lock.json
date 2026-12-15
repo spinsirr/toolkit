@@ -2,27 +2,27 @@
   "agents-sdk": {
     "repo": "cloudflare/skills",
     "path": "skills/agents-sdk",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   },
   "agents/comment-sicko.md": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/agents/comment-sicko.md",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "agents/poteto-agent.md": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/agents/poteto-agent.md",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "ai-gateway": {
     "repo": "vercel/vercel-plugin",
     "path": "skills/ai-gateway",
-    "commit": "1129d3bd15f2bbcb5a0596c58b0e75cc7e8d03e7"
+    "commit": "795cefe50d009c9a466529f7c64ff79643d3c163"
   },
   "ai-sdk": {
     "repo": "vercel/vercel-plugin",
     "path": "skills/ai-sdk",
-    "commit": "1129d3bd15f2bbcb5a0596c58b0e75cc7e8d03e7"
+    "commit": "795cefe50d009c9a466529f7c64ff79643d3c163"
   },
   "ai-slop-cleaner": {
     "repo": "Yeachan-Heo/oh-my-claudecode",
@@ -32,102 +32,102 @@
   "architect": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/architect",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "arena": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/arena",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "automate-me": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/automate-me",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "benchmark-checklist": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/benchmark-checklist",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "blast-radius": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/blast-radius",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "bro": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/bro",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "cf-cli": {
     "repo": "cloudflare/skills",
     "path": "skills/cf-cli",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   },
   "cloudflare": {
     "repo": "cloudflare/skills",
     "path": "skills/cloudflare",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   },
   "cloudflare-app-bootstrap": {
     "repo": "cloudflare/skills",
     "path": "skills/cloudflare-app-bootstrap",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   },
   "cloudflare-one": {
     "repo": "cloudflare/skills",
     "path": "skills/cloudflare-one",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   },
   "correct": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/correct",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "create-formal-verification-skill": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/create-formal-verification-skill",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "create-verification-skill": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/create-verification-skill",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "deployments-cicd": {
     "repo": "vercel/vercel-plugin",
     "path": "skills/deployments-cicd",
-    "commit": "1129d3bd15f2bbcb5a0596c58b0e75cc7e8d03e7"
+    "commit": "795cefe50d009c9a466529f7c64ff79643d3c163"
   },
   "diagram-design": {
     "repo": "cathrynlavery/diagram-design",
     "path": "skills/diagram-design",
-    "commit": "65ed6104138fe07f21a5dd044241b81fa58d91a3"
+    "commit": "649625125295c9befca4151a6c06838d2f735fd4"
   },
   "docs": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/docs",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "durable-objects": {
     "repo": "cloudflare/skills",
     "path": "skills/durable-objects",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   },
   "env-vars": {
     "repo": "vercel/vercel-plugin",
     "path": "skills/env-vars",
-    "commit": "1129d3bd15f2bbcb5a0596c58b0e75cc7e8d03e7"
+    "commit": "795cefe50d009c9a466529f7c64ff79643d3c163"
   },
   "figure-it-out": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/figure-it-out",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "frameworks-on-cloudflare": {
     "repo": "cloudflare/skills",
     "path": "skills/frameworks-on-cloudflare",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   },
   "frontend-design": {
     "repo": "anthropics/skills",
@@ -137,12 +137,12 @@
   "how": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/how",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "humanizer": {
     "repo": "blader/humanizer",
     "path": "SKILL.md",
-    "commit": "a32f24407364c74c812b43c15926d638bee1e072"
+    "commit": "a7d8ee075f06e624024beac0d4485b179a5e16ab"
   },
   "humanizer-zh": {
     "repo": "op7418/Humanizer-zh",
@@ -152,42 +152,42 @@
   "impeccable": {
     "repo": "pbakaus/impeccable",
     "path": ".agents/skills/impeccable",
-    "commit": "8693e5f8046858886ab24a99ab1051b2ef0797ae"
+    "commit": "acf8ea246360e9ef8cedd82adb4f9be82c1867e1"
   },
   "in-your-own-words": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/in-your-own-words",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "interrogate": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/interrogate",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "ketchup": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/ketchup",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "ketchup-video": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/ketchup-video",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "maintain-formal-verification-skill": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/maintain-formal-verification-skill",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "maintain-verification-skill": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/maintain-verification-skill",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "make-bot-ui": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/make-bot-ui",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "mcp-builder": {
     "repo": "anthropics/skills",
@@ -203,167 +203,167 @@
   "no-comments": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/no-comments",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "no-prose": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/no-prose",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "poteto-help": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/poteto-help",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "poteto-mode": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/poteto-mode",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-attack-the-premise": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-attack-the-premise",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-boundary-discipline": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-boundary-discipline",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-build-the-lever": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-build-the-lever",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-encode-lessons-in-structure": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-encode-lessons-in-structure",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-exhaust-the-design-space": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-exhaust-the-design-space",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-experience-first": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-experience-first",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-explain-the-number": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-explain-the-number",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-fix-root-causes": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-fix-root-causes",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-foundational-thinking": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-foundational-thinking",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-guard-the-context-window": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-guard-the-context-window",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-laziness-protocol": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-laziness-protocol",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-make-operations-idempotent": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-make-operations-idempotent",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-migrate-callers-then-delete-legacy-apis": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-migrate-callers-then-delete-legacy-apis",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-minimize-reader-load": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-minimize-reader-load",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-model-the-domain": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-model-the-domain",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-never-block-on-the-human": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-never-block-on-the-human",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-outcome-oriented-execution": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-outcome-oriented-execution",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-prove-it-works": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-prove-it-works",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-redesign-from-first-principles": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-redesign-from-first-principles",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-separate-before-serializing-shared-state": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-separate-before-serializing-shared-state",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-sequence-verifiable-units": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-sequence-verifiable-units",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-subtract-before-you-add": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-subtract-before-you-add",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-test-behavior-not-implementation": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-test-behavior-not-implementation",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "principle-type-system-discipline": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/principle-type-system-discipline",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "react-best-practices": {
     "repo": "vercel/vercel-plugin",
     "path": "skills/react-best-practices",
-    "commit": "1129d3bd15f2bbcb5a0596c58b0e75cc7e8d03e7"
+    "commit": "795cefe50d009c9a466529f7c64ff79643d3c163"
   },
   "recall": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/recall",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "reflect": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/reflect",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "reframe": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/reframe",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "setup-pstack": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/setup-pstack",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "shadcn": {
     "repo": "shadcn-ui/ui",
@@ -373,12 +373,12 @@
   "sharpen": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/sharpen",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "show-me-your-work": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/show-me-your-work",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "skill-creator": {
     "repo": "anthropics/skills",
@@ -388,12 +388,12 @@
   "statechart": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/statechart",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "stripe-best-practices": {
     "repo": "stripe/ai",
     "path": "skills/stripe-best-practices",
-    "commit": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0"
+    "commit": "2c5e8d1399858616374230fc16ab912d628af6ca"
   },
   "supabase": {
     "repo": "supabase/agent-skills",
@@ -408,32 +408,32 @@
   "swarm": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/swarm",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "tdd": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/tdd",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "teach": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/teach",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "technical-writing": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/technical-writing",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "typescript-best-practices": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/typescript-best-practices",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "unslop": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/unslop",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "use-railway": {
     "repo": "railwayapp/railway-skills",
@@ -443,7 +443,7 @@
   "vercel-cli": {
     "repo": "vercel/vercel-plugin",
     "path": "skills/vercel-cli",
-    "commit": "1129d3bd15f2bbcb5a0596c58b0e75cc7e8d03e7"
+    "commit": "795cefe50d009c9a466529f7c64ff79643d3c163"
   },
   "web-design-guidelines": {
     "repo": "vercel-labs/agent-skills",
@@ -458,16 +458,16 @@
   "why": {
     "repo": "cursor/plugins",
     "path": "harness/pstack/claude-code/skills/why",
-    "commit": "04a5bf5f4f06732e9802b35828ba074a2c94676c"
+    "commit": "f99500fad55ea7f3fd1e54fc392364c0762321bc"
   },
   "workers-best-practices": {
     "repo": "cloudflare/skills",
     "path": "skills/workers-best-practices",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   },
   "workers-development": {
     "repo": "cloudflare/skills",
     "path": "skills/workers-development",
-    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+    "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
   }
 }
